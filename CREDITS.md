@@ -9,7 +9,7 @@ the author below; Ghidra-Rare's changes are listed after them.
 | | |
 |---|---|
 | Source | [raybellis/ghidra-NS32016](https://github.com/raybellis/ghidra-NS32016), commit `f11d87c` ("fix inadvertently removed \"i\"") |
-| Ghidra-Rare fork | [aleph-void/ghidra-NS32016](https://github.com/aleph-void/ghidra-NS32016), branch `ghidra-rare` |
+| Ghidra-Rare fork | [aleph-void/AV-Ghidra-SLEIGH-NationalSemiconductor-NS32016](https://github.com/aleph-void/AV-Ghidra-SLEIGH-NationalSemiconductor-NS32016), branch `ghidra-rare` |
 | License | Apache-2.0 (`LICENSE`, unchanged); the Ghidra-Rare additions are under the same license |
 | Original author | Ray Bellis ([@raybellis](https://github.com/raybellis)), sole committer: the original NS32016 language definition and project |
 

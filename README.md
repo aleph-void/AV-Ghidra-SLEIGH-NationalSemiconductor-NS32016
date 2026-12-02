@@ -12,7 +12,7 @@ license; see `CREDITS.md`. Verification results, the test suite and every known 
 ## Install
 
 Download the zip for your Ghidra version from the
-[Releases page](https://github.com/aleph-void/ghidra-NS32016/releases) and install it with
+[Releases page](https://github.com/aleph-void/AV-Ghidra-SLEIGH-NationalSemiconductor-NS32016/releases) and install it with
 *File > Install Extensions*, or build it yourself:
 
     GHIDRA_INSTALL_DIR=/path/to/ghidra gradle buildExtension
